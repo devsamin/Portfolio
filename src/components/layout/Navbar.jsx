@@ -55,7 +55,7 @@ export default function Navbar() {
             {/* <span className="text-lg sm:text-2xl">𝑨𝒃𝒅𝒖𝒍𝒍𝒂 𝑨𝒍 𝑺𝒂𝒎𝒊𝒏</span> */}
           </Link>
 
-          <ul className="hidden items-center gap-1 md:flex">
+          <ul className="hidden items-center gap-1 lg:flex">
             {navLinks.map((link) => (
               <li key={link.href}>
                 <Link
@@ -70,7 +70,7 @@ export default function Navbar() {
 
           <Link
             href="#contact"
-            className="hidden rounded-full bg-white px-4 py-2 text-sm font-medium text-background transition-colors hover:bg-zinc-200 md:inline-flex"
+            className="hidden rounded-full bg-white px-4 py-2 text-sm font-medium text-background transition-colors hover:bg-zinc-200 lg:inline-flex"
           >
             Hire Me
           </Link>
@@ -78,7 +78,7 @@ export default function Navbar() {
           <button
             type="button"
             aria-label="Toggle menu"
-            className="rounded-lg p-2 text-zinc-400 hover:bg-white/5 hover:text-white md:hidden"
+            className="rounded-lg p-2 text-zinc-400 hover:bg-white/5 hover:text-white lg:hidden"
             onClick={() => setMobileOpen(!mobileOpen)}
           >
             {mobileOpen ? <X size={22} /> : <Menu size={22} />}
@@ -92,7 +92,7 @@ export default function Navbar() {
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
             exit={{ opacity: 0 }}
-            className="fixed inset-0 z-40 bg-background/95 backdrop-blur-xl md:hidden"
+            className="fixed inset-0 z-40 bg-background/95 backdrop-blur-xl lg:hidden"
           >
             <motion.ul
               initial={{ opacity: 0, y: 20 }}

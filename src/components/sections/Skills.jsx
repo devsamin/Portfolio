@@ -3,8 +3,17 @@
 import { useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import SectionHeading from "@/components/ui/SectionHeading";
+import FilterTabs from "@/components/ui/FilterTabs";
 import SkillCard from "@/components/skills/SkillCard";
 import { skillTabs, filterableSkills } from "@/data/portfolio";
+
+const filterOptions = skillTabs.map((tab) => ({
+  ...tab,
+  count:
+    tab.id === "all"
+      ? filterableSkills.length
+      : filterableSkills.filter((skill) => skill.category === tab.id).length,
+}));
 
 export default function Skills() {
   const [activeTab, setActiveTab] = useState("all");
@@ -24,32 +33,12 @@ export default function Skills() {
           description="Explore my toolkit across the full stack — filter by category to dive deeper."
         />
 
-        <div className="mb-10 flex gap-2 overflow-x-auto pb-2 scrollbar-thin md:flex-wrap md:overflow-visible md:pb-0">
-          {skillTabs.map((tab) => {
-            const isActive = activeTab === tab.id;
-            return (
-              <button
-                key={tab.id}
-                type="button"
-                onClick={() => setActiveTab(tab.id)}
-                className={`relative shrink-0 rounded-full px-4 py-2 text-sm font-medium transition-all duration-300 ${
-                  isActive
-                    ? "text-white"
-                    : "text-muted hover:bg-white/[0.05] hover:text-zinc-300"
-                }`}
-              >
-                {isActive && (
-                  <motion.span
-                    layoutId="skill-tab-bg"
-                    className="absolute inset-0 rounded-full bg-gradient-to-r from-purple via-accent to-blue-500 shadow-glow-purple"
-                    transition={{ type: "spring", stiffness: 380, damping: 30 }}
-                  />
-                )}
-                <span className="relative z-10">{tab.label}</span>
-              </button>
-            );
-          })}
-        </div>
+        <FilterTabs
+          label="Filter skills by category"
+          options={filterOptions}
+          value={activeTab}
+          onChange={setActiveTab}
+        />
 
         <motion.div
           layout

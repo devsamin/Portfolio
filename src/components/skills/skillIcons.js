@@ -36,6 +36,11 @@ import {
   Repeat,
   PenTool,
   Cpu,
+  BrainCircuit,
+  Link,
+  Waypoints,
+  FileSearch,
+  DatabaseZap,
 } from "lucide-react";
 
 export const skillIconMap = {
@@ -87,6 +92,11 @@ export const skillIconMap = {
   oop: Cpu,
   cp: Trophy,
   dsa: Binary,
+  llm: BrainCircuit,
+  langchain: Link,
+  langgraph: Waypoints,
+  rag: FileSearch,
+  vectordb: DatabaseZap,
   cursor: MousePointer2,
   claude: Bot,
   chatgpt: MessageSquare,

@@ -68,6 +68,7 @@ export const skillTabs = [
   { id: "deployment", label: "Deployment" },
   { id: "backend-tools", label: "Backend Tools" },
   { id: "problem-solving", label: "Problem Solving" },
+  { id: "ai-engineering", label: "AI Engineering" },
   { id: "ai-tools", label: "AI Tools" },
 ];
 
@@ -417,6 +418,42 @@ export const filterableSkills = [
   },
 
   {
+    id: 54,
+    name: "LLMs",
+    category: "ai-engineering",
+    categoryLabel: "AI Engineering",
+    icon: "llm",
+  },
+  {
+    id: 55,
+    name: "LangChain",
+    category: "ai-engineering",
+    categoryLabel: "AI Engineering",
+    icon: "langchain",
+  },
+  {
+    id: 56,
+    name: "LangGraph",
+    category: "ai-engineering",
+    categoryLabel: "AI Engineering",
+    icon: "langgraph",
+  },
+  {
+    id: 57,
+    name: "RAG",
+    category: "ai-engineering",
+    categoryLabel: "AI Engineering",
+    icon: "rag",
+  },
+  {
+    id: 58,
+    name: "Vector DB",
+    category: "ai-engineering",
+    categoryLabel: "AI Engineering",
+    icon: "vectordb",
+  },
+
+  {
     id: 34,
     name: "Cursor AI",
     category: "ai-tools",
@@ -502,10 +539,19 @@ export const achievements = [
   },
 ];
 
+// Filter buttons in the projects section, in display order.
+export const projectCategories = [
+  "Full Stack",
+  "Client Websites",
+  "Business Websites",
+  "AI Integrations",
+];
+
 export const projects = [
   {
     id: 1,
     title: "Local Market",
+    category: "Full Stack",
     description:
       "A modern e-commerce marketplace where users can browse products, manage carts, and place secure orders with integrated payment system.",
     tech: [
@@ -522,6 +568,7 @@ export const projects = [
   {
     id: 2,
     title: "Lureva Cleaning",
+    category: "Client Websites",
     description:
       "A professional cleaning services website developed for a client, with a polished responsive experience for presenting services and enquiries.",
     tech: ["Next.js", "TypeScript", "Tailwind CSS"],
@@ -533,6 +580,7 @@ export const projects = [
   {
     id: 3,
     title: "Trust Bank System",
+    category: "Business Websites",
     description:
       "Secure banking system with account management, transaction tracking, and authentication built using Django.",
     tech: ["Django", "Authentication", "Transaction System"],
@@ -543,6 +591,7 @@ export const projects = [
   {
     id: 4,
     title: "StackMSP",
+    category: "Client Websites",
     description:
       "A client website for a managed service provider, built with a responsive interface to clearly communicate its technology services.",
     tech: ["Next.js", "TypeScript", "Tailwind CSS"],
@@ -554,6 +603,7 @@ export const projects = [
   {
     id: 5,
     title: "WriteXray Reports",
+    category: "Client Websites",
     description:
       "A client reporting platform with a modern, responsive interface built for clear and efficient report access.",
     tech: ["Next.js", "TypeScript", "Tailwind CSS"],
@@ -565,6 +615,7 @@ export const projects = [
   {
     id: 6,
     title: "Find Job Platform",
+    category: "Full Stack",
     description:
       "A job search platform with REST API backend and responsive frontend for browsing and exploring job listings efficiently.",
     tech: ["Django REST Framework", "JavaScript", "HTML", "CSS"],
@@ -575,6 +626,7 @@ export const projects = [
   {
     id: 7,
     title: "StackMSP",
+    category: "Client Websites",
     description:
       "A client website for a managed service provider, built with a responsive interface to clearly communicate its technology services.",
     tech: ["Next.js", "TypeScript", "Tailwind CSS"],
@@ -586,6 +638,7 @@ export const projects = [
   {
     id: 8,
     title: "Mano Steel",
+    category: "Client Websites",
     description:
       "A responsive client website developed to present Mano Steel's business and offerings clearly across devices.",
     tech: ["Next.js", "TypeScript", "Tailwind CSS"],
@@ -597,6 +650,7 @@ export const projects = [
   {
     id: 9,
     title: "Lumera",
+    category: "Client Websites",
     description:
       "A modern client website built with a clean, responsive interface and maintainable frontend architecture.",
     tech: ["Next.js", "TypeScript", "Tailwind CSS"],
@@ -608,6 +662,7 @@ export const projects = [
   {
     id: 10,
     title: "Kristal Bullo",
+    category: "Client Websites",
     description:
       "A client-focused web experience designed and developed with a responsive, polished presentation.",
     tech: ["Next.js", "TypeScript", "Tailwind CSS"],
@@ -619,6 +674,7 @@ export const projects = [
   {
     id: 11,
     title: "Josequi",
+    category: "Client Websites",
     description:
       "A responsive client website built to deliver a refined online presence and clear content experience.",
     tech: ["Next.js", "TypeScript", "Tailwind CSS"],
@@ -630,6 +686,7 @@ export const projects = [
   {
     id: 12,
     title: "My Alchemy Wellness",
+    category: "Client Websites",
     description:
       "A wellness-focused client website with a responsive experience for presenting services and brand information.",
     tech: ["Next.js", "TypeScript", "Tailwind CSS"],
@@ -641,6 +698,7 @@ export const projects = [
   {
     id: 13,
     title: "Maridelgad",
+    category: "Client Websites",
     description:
       "A client website developed with a modern, responsive interface and a maintainable Next.js codebase.",
     tech: ["Next.js", "TypeScript", "Tailwind CSS"],
@@ -652,6 +710,7 @@ export const projects = [
   {
     id: 14,
     title: "Football Turf Booking",
+    category: "Full Stack",
     description:
       "A full-stack football turf booking platform with real-time slot availability, secure JWT authentication, and online payments using Stripe.",
     tech: [
@@ -663,11 +722,13 @@ export const projects = [
     ],
     github: "https://github.com/devsamin/Football-Booking-Turf-Frontend",
     live: "https://football-turf-booking.vercel.app/",
+    offline: true, // link returns 404; remove this line once it is deployed again
     featured: true,
   },
   {
     id: 15,
     title: "Tic Tac Toe Game",
+    category: "AI Integrations",
     description:
       "Interactive Tic Tac Toe game with AI opponent, two-player mode, and a clean responsive UI built using vanilla JavaScript.",
     tech: ["HTML", "CSS", "JavaScript", "Game Logic", "AI"],
@@ -678,6 +739,7 @@ export const projects = [
   {
     id: 16,
     title: "Dragon News Portal",
+    category: "AI Integrations",
     description:
       "Responsive news portal with Firebase authentication and categorized content using React, Tailwind, and DaisyUI.",
     tech: ["React", "Tailwind CSS", "DaisyUI", "Firebase Auth"],
@@ -688,16 +750,19 @@ export const projects = [
   {
     id: 17,
     title: "React Calculator",
+    category: "AI Integrations",
     description:
       "Modern calculator app with smooth UI and support for basic and advanced operations.",
     tech: ["React", "Tailwind CSS", "JavaScript", "Framer Motion"],
     github: "https://github.com/devsamin/react-calculator",
     live: "https://react-calculator-samin.vercel.app/",
+    offline: true, // link returns 404; remove this line once it is deployed again
     featured: false,
   },
   {
     id: 18,
     title: "Library Management System",
+    category: "Business Websites",
     description:
       "System for managing books, members, and transactions in a library with user authentication.",
     tech: ["Django", "CRUD", "Authentication"],
@@ -708,6 +773,7 @@ export const projects = [
   {
     id: 19,
     title: "Car Shop",
+    category: "Business Websites",
     description:
       "Car sales platform with inventory management and admin dashboard for managing listings.",
     tech: ["Django", "Bootstrap", "Inventory Management"],
@@ -718,6 +784,7 @@ export const projects = [
   {
     id: 20,
     title: "Task Management System",
+    category: "Business Websites",
     description:
       "Full CRUD task management system with authentication and REST API support.",
     tech: ["Django", "REST API", "CRUD", "Authentication"],
@@ -728,6 +795,7 @@ export const projects = [
   {
     id: 21,
     title: "Food Search App",
+    category: "AI Integrations",
     description:
       "Web app for searching food recipes using external APIs with real-time search functionality.",
     tech: ["HTML", "CSS", "Bootstrap", "JavaScript", "API"],
